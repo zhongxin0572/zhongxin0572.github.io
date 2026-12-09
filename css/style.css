@@ -993,6 +993,33 @@ h6,
 .archive-year-wrap .archive-year {
   color: #6c757d;
 }
+.notice-list .notice-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #dee2e6;
+  color: #212529;
+  text-decoration: none;
+}
+.notice-list .notice-item:hover {
+  color: #1e90ff;
+}
+.notice-list .notice-item:hover .notice-title {
+  color: #1e90ff;
+}
+.notice-list .notice-item .notice-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.notice-list .notice-item .notice-date {
+  flex: none;
+  font-size: 0.9em;
+}
 .article-cover {
   position: relative;
   border-radius: 0.4rem;
