@@ -2355,6 +2355,9 @@ code {
 .article-entry .headerlink {
   display: none;
 }
+.article-entry .article-signoff {
+  text-align: right;
+}
 .index-about {
   position: relative;
   z-index: 1;
