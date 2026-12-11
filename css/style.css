@@ -2345,6 +2345,16 @@ code {
   object-fit: cover;
   object-position: center;
 }
+.article-title {
+  text-align: center;
+  font-size: 2.4rem;
+}
+.article-entry h2 {
+  font-size: 1.8rem;
+}
+.article-entry .headerlink {
+  display: none;
+}
 .index-about {
   position: relative;
   z-index: 1;
